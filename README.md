@@ -1,16 +1,22 @@
-## Hi there 👋
+<img src="assets/header.svg" width="100%" alt="Hello, I'm Marinus Yao Norvor, a computer engineering student at Ashesi University, building across hardware, networks and the web." />
 
-<!--
-**marinusnorvor/marinusnorvor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/status.svg" width="100%" alt="Learning embedded systems and cybersecurity. Open to internships and collaborations." />
 
-Here are some ideas to get you started:
+<img src="assets/skills.svg" width="100%" alt="Skills: Python, Django, FastAPI, React, Next.js, PostgreSQL, networking and robotics. Learning embedded systems, IoT and cybersecurity." />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="assets/robot.gif" width="100%" alt="Animation of a small robot car following a track" />
+
+<img src="assets/activity.svg" width="100%" alt="My GitHub activity: contributions, streaks and most used languages" />
+
+<img src="assets/connect.svg" width="100%" alt="Let's build something" />
+
+<p align="center">
+  <a href="mailto:marinusnorvor@gmail.comL"><img src="assets/email.svg" width="150" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/marinusnorvor03/"><img src="assets/linkedin.svg" width="150" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=marinusnorvor&label=PROFILE+VIEWS&color=a3e635&style=for-the-badge" alt="Profile views" />
+</p>
+
+<p align="center"><sub>Absolute maximum ratings: one bug at a time.</sub></p>
