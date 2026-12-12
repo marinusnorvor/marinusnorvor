@@ -63,9 +63,10 @@ def languages(repos, login):
     ranked = sorted(((n, v / total) for n, v in scores.items()), key=lambda i: -i[1])
     shown = [i for i in ranked[:9] if i[1] >= 0.01]
     rest = 1 - sum(v for _, v in shown)
-    if len(shown) < len(ranked):
+    if ranked and rest >= 0.005:  # leave out "Other" when it would read 0%
         shown.append(("Other", rest))
-    return shown
+    kept = sum(v for _, v in shown) or 1
+    return [(n, v / kept) for n, v in shown]
 
 
 def percentages(shares):
